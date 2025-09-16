@@ -136,10 +136,17 @@ h1 {
 }
 
 .meal img {
-  width: 100%;
+  width: 280px;
   height: 200px;
   margin: auto;
   object-fit: cover; /* ensures images don’t stretch */
+}
+
+@media screen and (max-width: 768px) {
+  .meal img {
+    width: 100%;
+  }
+  
 }
 
 .meal h2 {
@@ -160,7 +167,7 @@ h1 {
   margin: 0;
 }
 
-.meal li {
+.meal p {
   font-size: 14px;
   line-height: 1.4;
   margin-bottom: 8px;

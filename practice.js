@@ -36,7 +36,7 @@ async function searchMeal() {
             <ul>${meal.strInstructions
                     .split("\n")
                     .filter(step => step.trim() !== "")
-                    .map(step => `<li>${step}</li>`)
+                    .map(step => `<p>${step}</p>`)
                     .join("")
                 }
             </ul>
@@ -78,7 +78,7 @@ window.addEventListener("DOMContentLoaded", () => {
                 <ul>${meal.strInstructions
                     .split("\n")
                     .filter(step => step.trim() !== "")
-                    .map(step => `<li>${step}</li>`)
+                    .map(step => `<p>${step}</p>`)
                     .join("")}
                 </ul>
             `;
